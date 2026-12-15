@@ -6,7 +6,7 @@
 
 This project was completed as part of the Data Analytics capstone (MGMT-6219) at Fanshawe College, in collaboration with a luxury furniture and home décor retailer through Riipen.
 
-The project focused on evaluating the company's e-commerce performance using Shopify data from January to October 2026, compared with the same period in 2025.
+The project focused on evaluating the company's e-commerce performance using Shopify Analytics data from January to October 2026, compared with the same period in 2025.
 
 Our objective was to understand sales performance, product contribution, geographic market trends, website engagement and customer conversion. Through this analysis, we identified business challenges and developed practical recommendations to support informed decision-making and ongoing performance monitoring.
 
@@ -43,36 +43,38 @@ This experience allowed me to combine hands-on technical analytics with project 
 - Identified modest sales growth alongside declining average order value, highlighting opportunities to improve purchasing value and sales consistency.
 - Examined geographic market performance and identified increasing dependence on a single market.
 - Identified leading products and categories contributing to business sales performance.
-- Investigated unusual website traffic patterns and customer conversion gaps while documenting the limitations of the available data.
-- Developed an interactive Power BI dashboard and contributed to evidence-based recommendations supporting future business decisions.
+- Investigated unusual website traffic patterns and customer conversion gaps while documenting data limitations and distinguishing potential causes from confirmed findings.
+- Developed an interactive Power BI dashboard and contributed to evidence-based recommendations with practical actions, measurable success indicators and a proposed implementation roadmap.
 
 ## Repository Navigation
 
-This portfolio is being organized into the following sections:
+This portfolio is organized into the following sections:
 
 | Folder | Description |
 | --- | --- |
-| `dashboard/` | Dashboard documentation, KPI definitions and permitted visual previews. |
-| `data/` | Data structure, illustrative sample datasets and data dictionary. |
-| `analysis/` | Analytical methodology, data preparation workflow and KPI calculations. |
-| `documentation/` | Anonymized project documentation, business insights and recommendations. |
+| [Dashboard](./dashboard/) | Power BI dashboard previews, technical documentation and DAX measures. |
+| [Data](./Data/) | Data preparation workflow, data quality documentation and data dictionary. |
+| [Analysis](./Analysis_Portfolio/analysis/) | Analytical methodology and KPI calculations. |
+| [Documentation](./Business_Documentation_Portfolio/documentation/) | Business findings, actionable recommendations and proposed implementation roadmap. |
 
-The repository is designed to demonstrate the analytical process, technical skills and business reasoning applied throughout the project.
+The repository demonstrates the analytical process, technical skills and business reasoning applied throughout the project.
 
 ## Privacy & Client Confidentiality
 
-This portfolio presents an anonymized summary of a real client-based analytics project. Original commercial datasets, sensitive business figures and confidential client documents are not publicly shared.
+In accordance with the capstone portfolio guidelines provided by Fanshawe College, this repository showcases selected project deliverables while respecting client confidentiality.
 
-Any synthetic or illustrative datasets included in this repository will be clearly identified and will not represent actual client transactions.
+The following measures were taken when preparing this portfolio:
 
-This approach reflects my commitment to responsible data handling, client confidentiality and professional data governance.
+- Original Shopify datasets and cleaned company datasets are excluded from the public repository.
+- The original Power BI project file containing the underlying business data is not publicly shared.
+- Static dashboard previews are used to demonstrate dashboard design, analytical capabilities and reporting functionality without distributing the underlying datasets.
+- Data preparation, analytical methodology and KPI calculations are documented without publishing source records.
+- Business findings and recommendations are presented in a summarized format, with selected performance indicators providing context for the analysis.
+
+The portfolio is intended to demonstrate my professional and technical contributions while maintaining responsible data handling practices and respecting the confidentiality of the industry partner.
 
 ## Author
 
 **Josiah Ajah-Okike**
 
-Data Analytics | Fanshawe College
-
-Project Coordinator & Data Analyst | MGMT-6219 Capstone
-
-October – December 2026
+Data Analytics | Business Intelligence | Business Performance Analysis
